@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="104" fill="#2f3a22"/>
+  <path d="M104 512V408h304v104z" fill="#26301b"/>
+  <!-- the flame, standing on the book -->
+  <path d="M256 70c44 50 62 82 62 113a62 62 0 0 1-124 0c0-31 18-63 62-113z" fill="#e9a43e"/>
+  <path d="M256 138c20 25 28 40 28 55a28 28 0 0 1-56 0c0-15 8-30 28-55z" fill="#fbe7b5"/>
+  <path d="M256 238v24" stroke="#fbf3df" stroke-width="12" stroke-linecap="round"/>
+  <!-- the book block between two boards -->
+  <path d="M92 262h300a22 22 0 0 1 22 22v8H92a15 15 0 0 1 0-30z" fill="#8ea067"/>
+  <path d="M106 292h294v112H106z" fill="#f4ead2"/>
+  <path d="M106 310h294M106 328h294M106 346h294M106 366h294M106 386h294" stroke="#c9b68c" stroke-width="6"/>
+  <path d="M92 404h322v8a22 22 0 0 1-22 22H92a15 15 0 0 1-15-15 15 15 0 0 1 15-15z" fill="#8ea067"/>
+  <path d="M92 262c-26 0-34 36-34 86s8 86 34 86h22c-18-22-24-52-24-86s6-64 24-86z" fill="#6f8250"/>
+  <path d="M318 404h34v78l-17-16-17 16z" fill="#e9a43e"/>
+</svg>

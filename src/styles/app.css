@@ -1,0 +1,219 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (C) 2026 Waseem Anjum */
+@import "tailwindcss";
+@import "@fontsource-variable/alegreya/wght.css";
+@import "@fontsource-variable/alegreya/wght-italic.css";
+@import "@fontsource/alegreya-sans/latin-400.css";
+@import "@fontsource/alegreya-sans/latin-ext-400.css";
+@import "@fontsource/alegreya-sans/latin-400-italic.css";
+@import "@fontsource/alegreya-sans/latin-500.css";
+@import "@fontsource/alegreya-sans/latin-ext-500.css";
+@import "@fontsource/alegreya-sans/latin-700.css";
+@import "@fontsource/alegreya-sans/latin-ext-700.css";
+@import "./tokens.css";
+@import "./manuscript.css";
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("../../src-tauri/resources/fonts/EBGaramond_400Regular.ttf");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  src: url("../../src-tauri/resources/fonts/EBGaramond_400Regular_Italic.ttf");
+}
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("../../src-tauri/resources/fonts/CrimsonPro_400Regular.ttf");
+}
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: italic;
+  src: url("../../src-tauri/resources/fonts/CrimsonPro_400Regular_Italic.ttf");
+}
+@font-face {
+  font-family: "Libre Baskerville";
+  src: url("../../src-tauri/resources/fonts/LibreBaskerville_400Regular.ttf");
+}
+@font-face {
+  font-family: "Libre Baskerville";
+  font-style: italic;
+  src: url("../../src-tauri/resources/fonts/LibreBaskerville_400Regular_Italic.ttf");
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../../src-tauri/resources/fonts/CormorantGaramond_500Medium.ttf");
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: italic;
+  src: url("../../src-tauri/resources/fonts/CormorantGaramond_500Medium_Italic.ttf");
+}
+
+@theme inline {
+  --font-sans: "Alegreya Sans", "Segoe UI", sans-serif;
+  --font-serif: "Alegreya Variable", Georgia, serif;
+  --color-wall: var(--wall);
+  --color-shelf: var(--shelf);
+  --color-page: var(--page);
+  --color-raised: var(--raised);
+  --color-hover: var(--hover);
+  --color-press: var(--press);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-moss: var(--moss);
+  --color-moss-hover: var(--moss-hover);
+  --color-on-moss: var(--on-moss);
+  --color-moss-soft: var(--moss-soft);
+  --color-candle: var(--candle);
+  --color-flame: var(--flame);
+  --color-candle-soft: var(--candle-soft);
+  --color-russet: var(--russet);
+  --color-russet-soft: var(--russet-soft);
+  --shadow-page: var(--shadow-page);
+  --shadow-float: var(--shadow-float);
+  --text-xs: 12.5px;
+  --text-sm: 13.5px;
+  --text-base: 15px;
+  --text-lg: 17px;
+  --text-xl: 21px;
+  --text-2xl: 28px;
+  --radius: 3px;
+  --radius-sm: 2px;
+  --radius-lg: 5px;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    background: var(--wall);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 20px;
+    font-variant-numeric: lining-nums;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+  button {
+    cursor: default;
+  }
+  input,
+  textarea {
+    user-select: text;
+    font: inherit;
+    color: inherit;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--flame) 42%, transparent);
+  }
+  ::placeholder {
+    color: var(--ink-2);
+    opacity: 1;
+  }
+  :focus-visible {
+    outline: 2px solid var(--candle);
+    outline-offset: 1px;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--line-strong) 65%, transparent) transparent;
+  }
+}
+
+@layer components {
+  .num {
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .field {
+    height: 30px;
+    width: 100%;
+    border: 1px solid var(--line);
+    border-bottom-color: var(--line-strong);
+    border-radius: 3px;
+    background: var(--page);
+    padding: 0 9px;
+    transition: border-color 0.14s;
+  }
+  .field:hover {
+    border-color: var(--line-strong);
+  }
+  .field:focus {
+    border-color: var(--candle);
+    outline: 1px solid var(--candle);
+    outline-offset: 0;
+  }
+  .field:disabled {
+    opacity: 0.55;
+  }
+  textarea.field {
+    height: auto;
+    padding: 6px 9px;
+    resize: none;
+  }
+  .pop {
+    transform-origin: var(--transform-origin);
+    transition:
+      opacity 0.14s var(--ease-out),
+      transform 0.14s var(--ease-out);
+  }
+  .pop[data-starting-style],
+  .pop[data-ending-style] {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+}
+
+/* The tools step back while words arrive, and return at a touch of the pointer. */
+.tools {
+  transition: opacity 0.2s var(--ease-out);
+}
+[data-writing="true"] .tools {
+  opacity: 0.22;
+  transition: opacity 0.6s ease;
+}
+[data-writing="true"] .tools:focus-within {
+  opacity: 1;
+}
+
+/* Windows contrast themes drop every background, so what is chosen gets a line and data keeps its colour. */
+@media (forced-colors: active) {
+  [aria-selected="true"],
+  [aria-pressed="true"],
+  [aria-checked="true"],
+  [aria-current]:not([aria-current="false"]),
+  [data-highlighted] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  button,
+  .field {
+    border: 1px solid ButtonBorder;
+  }
+  mark {
+    background: Mark;
+    color: MarkText;
+  }
+  [data-keep-colour],
+  [data-keep-colour] * {
+    forced-color-adjust: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

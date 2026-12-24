@@ -1,0 +1,85 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (C) 2026 Waseem Anjum */
+/* A desk at dusk. The page is lit; everything else is oatmeal, moss and shadow. */
+:root {
+  color-scheme: light;
+  --wall: #e3dccb;
+  --shelf: #d6cdb8;
+  --page: #fbf8f0;
+  --raised: #f4efe2;
+  --hover: #d9d0ba;
+  --press: #ccc2a8;
+  --line: #c7bda3;
+  --line-strong: #8f866b;
+  --ink: #2a2a20;
+  --ink-2: #5a5744;
+  --moss: #47562f;
+  --moss-hover: #3a4726;
+  --on-moss: #fbf8f0;
+  --moss-soft: #cfd4b6;
+  --candle: #7a4604;
+  --flame: #e2982f;
+  --candle-soft: #f0d9a8;
+  --russet: #97391f;
+  --russet-soft: #f0d3c4;
+  --leaf-a: #f3ecda;
+  --leaf-b: #d9ceb1;
+  --cloth: #5b6b3e;
+  --cloth-ink: #f3ecd8;
+  --cloth-edge: #434f2c;
+  --shadow-page: 0 1px 2px rgb(60 48 20 / 0.12), 0 8px 28px -12px rgb(60 48 20 / 0.28);
+  --shadow-float: 0 2px 6px rgb(50 40 16 / 0.14), 0 14px 36px -10px rgb(50 40 16 / 0.36);
+  --board: #8b6c45;
+  --pane: #6c6b5c;
+  --frame: #494838;
+  --c-moss: #55692f;
+  --c-fern: #2f7350;
+  --c-candle: #a96508;
+  --c-russet: #a4401f;
+  --c-rose: #a8425c;
+  --c-plum: #7a4a78;
+  --c-slate: #55646e;
+  --c-bark: #7a5a3c;
+  --c-gold: #857000;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --wall: #25241c;
+  --shelf: #1d1c16;
+  --page: #2c2a21;
+  --raised: #333127;
+  --hover: #38362a;
+  --press: #454232;
+  --line: #434030;
+  --line-strong: #8a836a;
+  --ink: #e6dec9;
+  --ink-2: #b3ab92;
+  --moss: #a9b886;
+  --moss-hover: #bccb99;
+  --on-moss: #1f2016;
+  --moss-soft: #394128;
+  --candle: #e9ab50;
+  --flame: #f0b04d;
+  --candle-soft: #54401d;
+  --russet: #e58f70;
+  --russet-soft: #542c1f;
+  --leaf-a: #57503d;
+  --leaf-b: #3b3629;
+  --cloth: #3c4729;
+  --cloth-ink: #e2dcc0;
+  --cloth-edge: #2a321c;
+  --shadow-page: 0 1px 2px rgb(0 0 0 / 0.3), 0 10px 32px -12px rgb(0 0 0 / 0.55);
+  --shadow-float: 0 2px 6px rgb(0 0 0 / 0.35), 0 16px 40px -10px rgb(0 0 0 / 0.7);
+  --board: #57452e;
+  --pane: #1b1a14;
+  --frame: #6d6650;
+  --c-moss: #a9b886;
+  --c-fern: #7fbf9a;
+  --c-candle: #e9ab50;
+  --c-russet: #e58f70;
+  --c-rose: #e08fa3;
+  --c-plum: #c79ac4;
+  --c-slate: #a3b1ba;
+  --c-bark: #c9a27c;
+  --c-gold: #cdb84c;
+}

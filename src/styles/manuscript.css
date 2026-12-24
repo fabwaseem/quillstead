@@ -1,0 +1,161 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (C) 2026 Waseem Anjum */
+/* The page being written on. */
+.sheet {
+  font-family: var(--ms-font);
+  font-size: var(--ms-size);
+  line-height: var(--ms-lead);
+  font-variant-numeric: oldstyle-nums;
+  hyphens: manual;
+}
+.ProseMirror {
+  position: relative;
+  outline: none;
+  user-select: text;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  caret-color: var(--candle);
+  font-feature-settings: "liga", "kern";
+  counter-reset: fn var(--fn-from, 0);
+}
+.ProseMirror p {
+  margin: 0;
+}
+.indented .ProseMirror p + p {
+  text-indent: 1.4em;
+}
+.spaced .ProseMirror p + p {
+  margin-top: 0.75em;
+}
+.ProseMirror p.set-apart,
+.ProseMirror blockquote p,
+.ProseMirror hr + p {
+  text-indent: 0 !important;
+}
+.ProseMirror blockquote {
+  margin: 0.8em 1.6em;
+  color: var(--ink-2);
+}
+.ProseMirror h4 {
+  margin: 1.4em 0 0.5em;
+  font-weight: 500;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+  text-align: center;
+}
+.ProseMirror hr {
+  border: 0;
+  height: 1.6em;
+  text-align: center;
+}
+.ProseMirror hr::before {
+  content: "* * *";
+  color: var(--ink-2);
+  letter-spacing: 0.3em;
+}
+.ProseMirror hr.ProseMirror-selectednode {
+  background: var(--candle-soft);
+}
+/* Only the paragraphs near the window are laid out in a very long scene. */
+.ProseMirror.long > * {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 5em;
+}
+.ProseMirror .caps {
+  font-variant-caps: small-caps;
+}
+.ProseMirror ins {
+  text-decoration: underline;
+  text-decoration-color: var(--c-fern);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  color: var(--c-fern);
+}
+.ProseMirror del {
+  color: var(--russet);
+  text-decoration-thickness: 1px;
+}
+.ProseMirror .remark {
+  background: var(--candle-soft);
+  border-bottom: 1.5px solid var(--candle);
+}
+.ProseMirror .remark.done {
+  background: none;
+  border-bottom-style: dotted;
+}
+.ProseMirror .fn {
+  counter-increment: fn;
+  cursor: pointer;
+  font-size: 0.68em;
+  line-height: 0;
+  vertical-align: super;
+  color: var(--candle);
+  padding: 0 1px;
+  font-variant-numeric: lining-nums;
+}
+.ProseMirror .fn::after {
+  content: counter(fn);
+}
+.ProseMirror .fn:hover,
+.ProseMirror .fn.ProseMirror-selectednode {
+  background: var(--candle-soft);
+}
+.p-spell {
+  text-decoration: underline wavy var(--russet);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-skip-ink: none;
+}
+.p-echo {
+  background: color-mix(in srgb, var(--c-plum) 24%, transparent);
+  border-radius: 2px;
+}
+.p-double {
+  background: color-mix(in srgb, var(--russet) 28%, transparent);
+  border-radius: 2px;
+}
+.p-find {
+  background: color-mix(in srgb, var(--flame) 45%, transparent);
+}
+.p-voice {
+  background: color-mix(in srgb, var(--flame) 50%, transparent);
+  border-radius: 2px;
+}
+.p-name {
+  text-decoration: underline;
+  text-decoration-color: var(--name, var(--moss));
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+.p-flash {
+  animation: flash 1.6s ease-out;
+}
+@keyframes flash {
+  from,
+  30% {
+    background: color-mix(in srgb, var(--flame) 60%, transparent);
+  }
+}
+/* Focus on one paragraph. */
+.one-paragraph .ProseMirror > * {
+  opacity: 0.32;
+  transition: opacity 0.2s;
+}
+.one-paragraph .ProseMirror > .here {
+  opacity: 1;
+}
+.ProseMirror-separator,
+.ProseMirror-trailingBreak {
+  display: inline;
+}
+
+/* An empty scene invites, it does not demand. */
+.ProseMirror.blank > p:first-child::before {
+  content: "Begin here.";
+  float: left;
+  height: 0;
+  color: var(--ink-2);
+  opacity: 0.7;
+  font-style: italic;
+  pointer-events: none;
+}

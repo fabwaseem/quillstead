@@ -1,0 +1,15 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+  "files": { "includes": ["src/**", "e2e/**", "tools/*.mjs", "*.ts", "*.json", "!src-tauri", "!dist"] },
+  "formatter": { "indentStyle": "space", "lineWidth": 140 },
+  "linter": {
+    "rules": {
+      "preset": "recommended",
+      "a11y": { "noStaticElementInteractions": "off", "useSemanticElements": "off", "useKeyWithClickEvents": "off" },
+      "suspicious": { "noArrayIndexKey": "off" },
+      "complexity": { "noImportantStyles": "off" },
+      "style": { "noNonNullAssertion": "off", "noDescendingSpecificity": "off" }
+    }
+  },
+  "css": { "parser": { "tailwindDirectives": true } }
+}

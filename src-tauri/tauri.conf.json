@@ -1,0 +1,60 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Quillstead",
+  "version": "0.1.0",
+  "identifier": "com.quillstead.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1444",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Quillstead",
+        "width": 1360,
+        "height": 880,
+        "minWidth": 760,
+        "minHeight": 480,
+        "decorations": false,
+        "visible": false,
+        "backgroundColor": "#e3dccb",
+        "dragDropEnabled": true
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data: blob: press: http://press.localhost",
+        "media-src": "blob:",
+        "font-src": "'self'",
+        "connect-src": "ipc: http://ipc.localhost",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "form-action": "'none'",
+        "frame-ancestors": "'none'"
+      },
+      "capabilities": ["main"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico", "icons/icon.icns", "icons/icon.png"],
+    "resources": { "../LICENSE": "licences/LICENSE.txt", "../THIRD-PARTY.md": "licences/THIRD-PARTY.txt", "resources/sample.json": "sample.json", "resources/fonts": "fonts" },
+    "category": "Productivity",
+    "publisher": "Waseem Anjum",
+    "homepage": "https://fabwaseem.com/",
+    "license": "AGPL-3.0-only",
+    "licenseFile": "../LICENSE",
+    "copyright": "Copyright © 2026 Waseem Anjum",
+    "shortDescription": "Novel writing and book making",
+    "longDescription": "Write a novel, keep every word safe on your own computer, and turn it into a finished book.",
+    "fileAssociations": [{ "ext": ["quillstead"], "name": "Quillstead book", "description": "Quillstead book", "role": "Editor", "mimeType": "application/x-quillstead" }],
+    "windows": { "nsis": { "installMode": "currentUser" }, "webviewInstallMode": { "type": "downloadBootstrapper" } }
+  }
+}
