@@ -35,9 +35,9 @@ It imports DOCX, Markdown, RTF, plain text and Scrivener projects, and exports e
 
 ## Download
 
-Version 0.1.0 is a first release. It has been tested by automated tools rather than by many people, so keep a copy of anything you import.
+Version 0.1.1 is a first release. It has been tested by automated tools rather than by many people, so keep a copy of anything you import.
 
-Get `Quillstead_0.1.0_x64-setup.exe` for 64-bit Windows 10 and 11 from the [releases page](https://github.com/fabwaseem/quillstead/releases).
+Get `Quillstead_0.1.1_x64-setup.exe` for 64-bit Windows 10 and 11 from the [releases page](https://github.com/fabwaseem/quillstead/releases).
 
 The file is not signed, so Windows warns you before the first start. [Installing](docs/INSTALL.md) explains what to click and how to check the download.
 

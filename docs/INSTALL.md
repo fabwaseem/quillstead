@@ -7,14 +7,14 @@ Quillstead runs on 64-bit Windows 10 and 11. Download the installer from the [re
 Every release has a file `SHA256SUMS.txt`. Work out the checksum of your download and compare it with the line for that file.
 
 ```powershell
-Get-FileHash .\Quillstead_0.1.0_x64-setup.exe
+Get-FileHash .\Quillstead_0.1.1_x64-setup.exe
 ```
 
 If the two differ, delete the file and download it again.
 
 ## Windows 10 and 11
 
-1. Run `Quillstead_0.1.0_x64-setup.exe`.
+1. Run `Quillstead_0.1.1_x64-setup.exe`.
 2. If you see "Windows protected your PC", choose **More info**, then **Run anyway**.
 3. It installs for your account only and needs no administrator.
 

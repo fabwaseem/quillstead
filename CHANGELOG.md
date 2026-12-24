@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.1.1]
+
+### Removed
+
+- Automatic hyphenation in PDF books for Dutch, Swedish and ten other languages. Those patterns are only under the LaTeX licence, which does not fit with the AGPL. Books in these languages still work; words are just not split at line ends.
+
 ## [0.1.0]
 
 First release.
@@ -20,5 +26,6 @@ First release.
 - Eight book designs, EPUB 3, print-ready PDF, standard manuscript, Markdown and plain text.
 - Spell checking and reading aloud, for Windows 10 and 11.
 
-[Unreleased]: https://github.com/fabwaseem/quillstead/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/fabwaseem/quillstead/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/fabwaseem/quillstead/releases/tag/v0.1.1
 [0.1.0]: https://github.com/fabwaseem/quillstead/releases/tag/v0.1.0

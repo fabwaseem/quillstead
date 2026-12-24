@@ -60,7 +60,7 @@ for name, version, kind, d in sorted(items):
 out = ["# Third-party software", "", "Quillstead is built with the software below. Each part keeps its own licence. Quillstead itself is under AGPL-3.0-only, see LICENSE. The list also covers parts that only a macOS or Linux build would contain.", "",
        "The licence text of typst-assets also covers fonts of that package which are not built into Quillstead, among them NewCM10-Regular under the GPL; of its fonts only the Foxit ones are inside. "
 "The hyphenation patterns inside hypher come from many authors. Most are under MIT, BSD, MPL or similar terms, or offer them as a choice. The Slovak ones are under the GPL, version 2 or later. "
-       "Those for Afrikaans, Catalan, Dutch, Georgian, Greek, Icelandic, Kurmanji, Russian, Serbian, Swedish, Turkish and Ukrainian are only under the LaTeX Project Public License (LPPL). Their own statements are at the end of this file.", "",
+       "Those for 12 languages that are only under the LaTeX Project Public License were taken out, see src-tauri/vendor/hypher/CHANGES.md. The statements of the others are at the end of this file.", "",
        "Quillstead contains no spelling dictionary. On Windows the system checks it.", "",
        "Pages are set with **Typst** (Apache-2.0), used as a library and unmodified. The sample book is *The Secret Garden* by Frances Hodgson Burnett (1911), in the public domain.", "",
        "Crates under MPL-2.0 are used unmodified. Their source is at https://crates.io under the names and versions listed.", "", "## Parts", ""]

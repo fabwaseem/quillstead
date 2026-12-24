@@ -2101,8 +2101,6 @@ dependencies = [
 [[package]]
 name = "hypher"
 version = "0.1.8"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "45f2b4f6b5da34d400d4c112eadcc14512cc5d04307a8eee182586d9bebd7ce6"
 
 [[package]]
 name = "iana-time-zone"
@@ -3704,7 +3702,7 @@ dependencies = [
 
 [[package]]
 name = "quillstead"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "aho-corasick",
  "chrono",

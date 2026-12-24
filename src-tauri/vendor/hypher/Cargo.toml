@@ -1,0 +1,98 @@
+# Changed for Quillstead: the 12 languages whose patterns are only under the
+# LaTeX Project Public License are taken out, see CHANGES.md.
+[package]
+name = "hypher"
+version = "0.1.8"
+rust-version = "1.64" # also change in ci.yml
+authors = ["Laurenz <laurmaedje@gmail.com>"]
+edition = "2021"
+description = "hypher separates words into syllables."
+repository = "https://github.com/typst/hypher"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+categories = ["text-processing", "internationalization", "no-std"]
+keywords = ["hyphenation", "syllables"]
+exclude = ["patterns/*"]
+
+[features]
+default = ["alloc", "full"]
+alloc = []
+full = [
+    "albanian",
+    "assamese",
+    "bengali",
+    "belarusian",
+    "bulgarian",
+    "croatian",
+    "czech",
+    "danish",
+    "english",
+    "estonian",
+    "finnish",
+    "french",
+    "galician",
+    "german",
+    "gujarati",
+    "hindi",
+    "hungarian",
+    "italian",
+    "kannada",
+    "latin",
+    "lithuanian",
+    "malayalam",
+    "marathi",
+    "mongolian",
+    "norwegian",
+    "oriya",
+    "panjabi",
+    "polish",
+    "portuguese",
+    "sanskrit",
+    "slovak",
+    "slovenian",
+    "spanish",
+    "tamil",
+    "telugu",
+    "turkmen",
+]
+albanian = []
+assamese = []
+bengali = []
+belarusian = []
+bulgarian = []
+croatian = []
+czech = []
+danish = []
+english = []
+estonian = []
+finnish = []
+french = []
+galician = []
+german = []
+gujarati = []
+hindi = []
+hungarian = []
+italian = []
+kannada = []
+latin = []
+lithuanian = []
+malayalam = []
+marathi = []
+mongolian = []
+norwegian = []
+oriya = []
+panjabi = []
+polish = []
+portuguese = []
+sanskrit = []
+slovak = []
+slovenian = []
+spanish = []
+tamil = []
+telugu = []
+turkmen = []
+[workspace]
+members = ["bench"]
+
+[profile.dev.build-override]
+opt-level = 1

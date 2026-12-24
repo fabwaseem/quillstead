@@ -1,6 +1,6 @@
 [package]
 name = "quillstead"
-version = "0.1.0"
+version = "0.1.1"
 description = "Novel writing and book making"
 edition = "2024"
 authors = ["Waseem Anjum"]
@@ -60,3 +60,7 @@ lto = "thin"
 codegen-units = 4
 strip = true
 panic = "unwind"
+
+# Without the patterns that are only under the LaTeX licence.
+[patch.crates-io]
+hypher = { path = "vendor/hypher" }

@@ -2,7 +2,7 @@
 
 Quillstead is built with the software below. Each part keeps its own licence. Quillstead itself is under AGPL-3.0-only, see LICENSE. The list also covers parts that only a macOS or Linux build would contain.
 
-The licence text of typst-assets also covers fonts of that package which are not built into Quillstead, among them NewCM10-Regular under the GPL; of its fonts only the Foxit ones are inside. The hyphenation patterns inside hypher come from many authors. Most are under MIT, BSD, MPL or similar terms, or offer them as a choice. The Slovak ones are under the GPL, version 2 or later. Those for Afrikaans, Catalan, Dutch, Georgian, Greek, Icelandic, Kurmanji, Russian, Serbian, Swedish, Turkish and Ukrainian are only under the LaTeX Project Public License (LPPL). Their own statements are at the end of this file.
+The licence text of typst-assets also covers fonts of that package which are not built into Quillstead, among them NewCM10-Regular under the GPL; of its fonts only the Foxit ones are inside. The hyphenation patterns inside hypher come from many authors. Most are under MIT, BSD, MPL or similar terms, or offer them as a choice. The Slovak ones are under the GPL, version 2 or later. Those for 12 languages that are only under the LaTeX Project Public License were taken out, see src-tauri/vendor/hypher/CHANGES.md. The statements of the others are at the end of this file.
 
 Quillstead contains no spelling dictionary. On Windows the system checks it.
 
@@ -18632,56 +18632,6 @@ The hyphenation patterns built into Quillstead come with the hypher package from
 Each file states its own licence. These are those statements, copied unchanged.
 
 ========================================================================
-hyph-af.tex
-========================================================================
-% title: Hyphenation patterns for Afrikaans
-% copyright: Copyright (C) 2013 Tilla Fick and Chris Swanepoel
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Afrikaans
-%     tag: af
-% version: 1.0 (September 2013)
-% authors:
-%     -
-%         name: Tilla Fick
-%         contact: fickm (at) unisa.ac.za
-%     -
-%         name: Chris Swanepoel
-%         contact: swanecj (at) unisa.ac.za
-%     -
-%         email: hyphen (at) rekenaar (dot) net
-% licence:
-%     name: LPPL
-%     version: 1.3
-%     or_later: true
-% hyphenmins:
-%     generation:
-%         left: 1
-%         right: 1
-%     typesetting:
-%         left: 1
-%         right: 2
-% changes:
-%     - 2013-10-08 Latest change
-% texlive:
-%     encoding: ec
-%     babelname: afrikaans
-%     message: Afrikaans hyphenation patterns
-%     description: |-
-%         Hyphenation patterns for Afrikaans in T1/EC and UTF-8 encodings.
-%         OpenOffice includes older patterns created by a different author,
-%         but the patterns packaged with TeX are considered superior in quality.
-% ==========================================
-% These patterns were generated with Opatgen from a lexicon
-% of 183 000 syllabified Afrikaans words.
-%
-% Define lefthyphenmin to one and righthyphenmin to two
-% (although righthyphenmin could technically be made one,
-%  in almost all cases a value of two gives better results)
-%
-
-========================================================================
 hyph-as.tex
 ========================================================================
 % title: Hyphenation patterns for Assamese
@@ -19777,77 +19727,6 @@ hyph-bn.tex
 %
 
 ========================================================================
-hyph-ca.tex
-========================================================================
-% This is a modified version of `cahyph.tex' for use with Typst's hypher. The
-% `n` compatibility command has been removed and the ^^ notation has been
-% resolved. We also removed non-pattern exceptions. The original file has been
-% retrieved from
-% https://ftp.uni-bayreuth.de/packages/TeX/languages/hyphenation/cahyph.tex on
-% February 27, 2024. The modification has been made by Martin Haug on the same
-% day.
-%
-% Hyphenation patterns for Catalan.
-% This is version 1.11
-% Compiled by Gon\c{c}al Badenes and Francina Turon,
-%       December 1991-January 1995.
-%
-% Copyright (C) 1991-2003 Gon\c{c}al Badenes
-%
-% -----------------------------------------------------------------
-% IMPORTANT NOTICE:
-%
-% This program can be redistributed and/or modified under the terms
-% of the LaTeX Project Public License Distributed from CTAN
-% archives in directory macros/latex/base/lppl.txt; either
-% version 1 of the License, or any later version.
-% -----------------------------------------------------------------
-%
-%%% ====================================================================
-%%%  @TeX-hyphen-file{
-%%%     author          = "Gon\c{c}al Badenes",
-%%%     version         = "1.11",
-%%%     date            = "15 July 2003",
-%%%     time            = "15:08:12 CET",
-%%%     filename        = "cahyph.tex",
-%%%     email           = "g.badenes@ieee.org",
-%%%     codetable       = "ISO/ASCII",
-%%%     keywords        = "TeX, hyphen, catalan",
-%%%     supported       = "yes",
-%%%     abstract        = "Catalan hyphenation patterns",
-%%%     docstring       = "This file contains the hyphenation patterns
-%%%                        for the catalan language",
-%%%  }
-%%% ====================================================================
-%
-% NOTICE: Version 1.11 is identical to version 1.10 (issued on January 17,
-%         1995) except for the updated copyright notice above.
-%
-% The macros used were created for ghyph31.tex by Bernd Raichle (see the
-% German hyphenation pattern files for further details)
-%
-% This patterns have been created using standard, conservative
-% hyphenation rules for catalan. The results have refined running them
-% through patgen. In that way, the number of hits has been increased.
-%
-% These rules produce no wrong patterns (Results checked against the
-% ``Diccionari Ortogr\`afic i de Pron\'uncia'', Enciclop\`edia
-% Catalana. The percentage of valid hyphen misses is lower than 1%
-%
-% Some of the patterns below represent combinations that never
-% happen in Catalan. We have tried to keep them to a minimum.
-%
-% *** IMPORTANT ***
-% \lefthyphenmin and \righthyphenmin should be set to 2 and 2
-% respectively. If you set them below these values incorrect breaks
-% will happen (specially at the beginning of foreign words and words
-% which begin with some prefixes).
-% *** IMPORTANT ***
-%
-% Please report any problem you might have to the authors!!!
-%
-
-========================================================================
 hyph-cs-sojka.tex
 ========================================================================
 % Authors: Petr Sojka <sojka (at) fi.muni.cz>, Ondrej Sojka <454904 (at) mail.muni.cz>
@@ -20003,57 +19882,6 @@ hyph-de-1996.tex
 %   6 6 | 6 12 | 1 9 1
 %   7 7 | 7 12 | 1 9 1
 %   8 8 | 8 12 | 1 9 1
-
-========================================================================
-hyph-el-monoton.tex
-========================================================================
-% title: Hyphenation patterns for Modern Greek, monotonic
-% copyright: Copyright (C) 2008-2011 Dimitrios Filippou
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Modern Greek, monotonic spelling
-%     tag: el-monoton
-% version: 5.0
-% authors:
-%   -
-%     name: Dimitrios Filippou
-%     contact: dimitrios.filippou (at) riotinto.com
-% licence:
-%     name: LPPL
-%     url: https://latex-project.org/lppl/
-% hyphenmins:
-%     typesetting:
-%         left: 1
-%         right: 1
-% changes:
-%     - Created:       June 6, 2008
-%     - Last modified: Sept. 12, 2011
-% texlive:
-%     babelname: monogreek
-%     use_old_patterns_comment: Old patterns work in a different way, one-to-one conversion from UTF-8 is not possible.
-%     legacy_patterns: grmhyph5.tex
-%     message: Hyphenation patterns for uni-accent (monotonic) Modern Greek
-%     package: greek
-% ==========================================
-% This file was first created by mechanical translation from
-% GRMhyph5.tex via "elhyph-utf8 -m -c" (version 0.1 by Peter
-% Heslin -- p.j.heslin at durham dot ac dot uk). Some additions
-% were also made by hand.
-%
-% Created by Dimitrios Filippou with some ideas borrowed from
-% Yannis Haralambous, Kostis Dryllerakis and Claudio Beccari.
-% Mojca Miklavec adapted it for the "hyph-utf8" package.
-%
-% These hyphenation patterns are explained in "modern.pdf", which
-% can be found in the "elhyphen" or "hyphenation-greek" package.
-%
-% Documentation in English can be found in: D. Filippou,
-% "Hyphenation patterns for Ancient and Modern Greek," in
-% "TeX, XML, and Digital Typography" (A. Syropoulos et al.,
-% eds.), Lecture Notes in Computer Science 3130, Springer-Verlag
-% Berlin-Heidelberg, 2004. ISBN 3-540-22801-2.
-%
 
 ========================================================================
 hyph-en-us.tex
@@ -20636,43 +20464,6 @@ hyph-hu.tex
 %
 
 ========================================================================
-hyph-is.tex
-========================================================================
-% title: Hyphenation patterns for Icelandic
-% copyright: Copyright (C) 1988, 2004 Jörgen Pind
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Icelandic
-%     tag: is
-% authors:
-%   -
-%     name: Jörgen Pind
-%     affiliation: Institute of Lexicography, Univ. of Iceland
-%     contact: jorgen (at) lexis.hi.is
-% licence:
-%     name: LPPL
-%     version: 1.2
-%     or_later: true
-%     url: http://www.latex-project.org/lppl.txt
-% hyphenmins:
-%     typesetting:
-%         left: 2
-%         right: 2
-% changes:
-%     - Nov 2 1988: Latest pattern change
-%     - Mar 2 2004: Uploaded a new version to CTAN, with a clarified license
-%           statement, at the request of the author, Jörgen Pind.
-%           Kristinn Gylfason (kristgy@ieee.org)
-% texlive:
-%     encoding: ec
-%     babelname: icelandic
-%     legacy_patterns: icehyph.tex
-%     message: Icelandic hyphenation patterns
-%     description: Hyphenation patterns for Icelandic in T1/EC and UTF-8 encodings.
-%
-
-========================================================================
 hyph-it.tex
 ========================================================================
 % title: Hyphenation patterns for Italian
@@ -20747,89 +20538,6 @@ hyph-it.tex
 % Standards Institution (Ente Nazionale di Unificazione UNI).  No guarantee
 % or declaration of fitness to any particular purpose is given and any
 % liability is disclaimed.
-%
-
-========================================================================
-hyph-ka.tex
-========================================================================
-% title: Hyphenation patterns for Georgian
-% copyright: Copyright (C) 2013 Levan Shoshiashvili
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% source: http://tex.tsu.ge
-% language:
-%     name: Georgian
-%     tag: ka
-% version: 0.3 (April 2013)
-% authors:
-%   -
-%     name: Levan Shoshiashvili
-%     contact: shoshia (at) hotmail.com
-% licence:
-%     name: LPPL
-%     version: 1.3
-%     or_later: true
-%     url: http://www.latex-project.org/lppl.txt
-% hyphenmins:
-%     typesetting:
-%         left: 1
-%         right: 2
-% changes:
-%     - 2013-04-15, version 0.3 Patterns regenerated with lefthyphenmin=1
-%     - 2013-03-01, version 0.2 Hyphenation patterns are regenerated from new wordlist
-%           (bigger wordlist, 150K words total, some words are fixed)
-%     - 2013-02-25, version 0.1 First release
-% texlive:
-%     encoding: t8m
-%     babelname: georgian
-%     message: Georgian hyphenation patterns
-%     description: Hyphenation patterns for Georgian in T8M, T8K and UTF-8 encodings.
-% ==========================================
-% Generated using patgen2.
-%
-
-========================================================================
-hyph-kmr.tex
-========================================================================
-% title: Hyphenation patterns for Kurmanji (Northern Kurdish)
-%     – as spoken in Turkey and by the Kurdish diaspora in Europe
-% copyright: Copyright (C) 2009 Jörg Knappen, Medeni Shemdê
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% version: 1.0
-% language:
-%     name: Kurmanji, Northern Kurdish
-%     tag: kmr
-% authors:
-%   -
-%     name: Jörg Knappen
-%     contact: jknappen (at) web.de
-%   -
-%     name: Medeni Shemdê
-% licence:
-%     name: LPPL
-%     version: 1.3
-%     status: maintained
-%     maintainer: Jörg Knappen
-%     url: https://latex-project.org/lppl/lppl-1-3.html
-% hyphenmins:
-%     typesetting:
-%         left: 2
-%         right: 2
-% changes:
-%     - 2009-06-29 last_modified
-% texlive:
-%     encoding: ec
-%     babelname: kurmanji
-%     legacy_patterns: kmrhyph.tex
-%     message: Kurmanji hyphenation patterns
-%     description: |-
-%         Hyphenation patterns for Kurmanji (Northern Kurdish) as spoken in
-%         Turkey and by the Kurdish diaspora in Europe, in T1/EC and UTF-8
-%         encodings.
-% ==========================================
-% The patterns are generated by patgen from a word list of approx. 2500
-% hyphenated words provided by Medeni Shemdê
 %
 
 ========================================================================
@@ -21331,69 +21039,6 @@ hyph-mr.tex
 %
 
 ========================================================================
-hyph-nl.tex
-========================================================================
-% title: Hyphenation patterns for Dutch
-% copyright: Copyright (C) 1996 Piet Tutelaers
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Dutch
-%     tag: nl
-% version: 1.1 (November 1996)
-% licence:
-%     name: LPPL
-%     version: 1
-%     or_later: true
-%     url: https://latex-project.org/lppl/
-% authors:
-%     -
-%         name: Piet Tutelaers
-%         contact: P.T.H.Tutelaers (at) tue.nl
-% hyphenmins:
-%     typesetting:
-%         left: 2
-%         right: 2
-% changes:
-%     - Version 1.1 November 1996
-%     - Copyright changed March 2000
-% texlive:
-%     encoding: ec
-%     babelname: dutch
-%     legacy_patterns: nehyph96.tex
-%     message: Dutch hyphenation patterns
-%     description: |-
-%         Hyphenation patterns for Dutch in T1/EC and UTF-8 encodings.
-%         These patterns don't handle cases like 'menuutje' > 'menu-tje',
-%         and don't hyphenate words that have different hyphenations according
-%         to their meaning.
-% known_bugs:
-%     xi-ii: 'when we’d expect xiii for a roman number (see GitHub issue #29)'
-% ==========================================
-% PURPOSE: 8-bit hyphenation patterns for TeX based upon the new Dutch
-%          spelling, officially since 1 August 1996. These patterns follow
-%          the new hyphenation rules in the ‘Woordenlijst Nederlandse
-%          Taal, SDU Uitgevers, Den Haag 1995’ (the so called ‘Groene
-%          Boekje’) described in section 5.2 (Het afbreekteken).
-%
-%          The main differences with our earlier patterns based upon the
-%          CELEX dictionary are:
-%           (1) provide 8-bit patterns based upon the T1 character encoding
-%               (the encoding for DC/EC compatible TeX fonts)
-%           (2) don’t hyphenate if this results in a syllable of one letter
-%               before or after the hyphen (hence hyphens in a-drenaline,
-%               studi-o, mensa-pen and vide-oachtig are invalid)
-%           (3) handle words derived from other languages (‘bastaard
-%               woorden’) according to the new rules
-%
-%          Like the CELEX patterns these patterns don’t hyphenate:
-%           (4) in a changing syllable (menuutje can not be hyphenated as
-%               menu-tje)
-%           (5) in words that have different hyphenations according to
-%               there meaning (buur-tje/buurt-je)
-%
-
-========================================================================
 hyph-no.tex
 ========================================================================
 % title: Hyphenation patterns for Norwegian
@@ -21739,54 +21384,6 @@ hyph-pt.tex
 %
 
 ========================================================================
-hyph-ru.tex
-========================================================================
-% title: Hyphenation patterns for Russian
-% copyright: Copyright (C) 1999-2003 Alexander I. Lebedev
-% notice:
-%     This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Russian
-%     tag: ru
-% version: 2003/03/10
-% authors:
-%     -
-%         name: Alexander I. Lebedev
-%         contact: swan (at) scon155.phys.msu.su
-% licence:
-%     name: LPPL
-%     version: 1.2
-%     or_later: true
-%     url: https://latex-project.org/lppl/
-% hyphenmins:
-%     typesetting:
-%         left: 2
-%         right: 2
-% texlive:
-%     encoding: t2a
-%     babelname: russian
-%     use_old_patterns_comment: The old system allows choosing patterns and encodings manually. That mechanism needs to be implemented first in this package, so we still fall back on old system.
-%     legacy_patterns: ruhyphen.tex
-%     message: Russian hyphenation patterns
-%     description: |-
-%         Hyphenation patterns for Russian in T2A and UTF-8 encodings.
-%         For 8-bit engines, the 'ruhyphen' package provides a number of
-%         different pattern sets, as well as different (8-bit) encodings, that
-%         can be chosen at format-generation time.  The UTF-8 version only
-%         provides the default pattern set.  A mechanism similar to the one used
-%         for 8-bit patterns may be implemented in the future.
-% ==========================================
-% Patterns were generated with patgen from a 990,000-word list and then
-% manually corrected.
-%
-% The program consists of the files ruhyphal.tex, cyryoal.tex and two
-% document files README.ruhyphal and hyphen.rules.  The file cyryoal.tex
-% can be regenerated using mkcyryo script (a part of ruhyphen package)
-% and the latest release of rus-ispell dictionaries
-% <ftp://scon155.phys.msu.su/pub/russian/ispell/>.
-
-========================================================================
 hyph-sa.tex
 ========================================================================
 % title: Hyphenation patterns for Sanskrit and Prakrit, Latin transliteration,
@@ -21826,58 +21423,6 @@ hyph-sa.tex
 % Created by Yves Codet. Special thanks to Jonathan Kew and Benjamin Varghese who provided very useful informations.
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-========================================================================
-hyph-sh-cyrl.tex
-========================================================================
-% title: Hyphenation patterns for Serbo-Croatian, Cyrillic script
-% copyright: Copyright (C) 1990, 2008 Dejan Muhamedagić
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Serbocroatian, Cyrillic script
-%     tag: sh-cyrl
-% version: 2.02 Jun 22, 2008
-% authors:
-%   -
-%     name: Dejan Muhamedagić
-%     contact: dejan (at) hello-penguin.com
-% licence:
-%     name: LPPL
-%     version: 1
-%     or_later: true
-%     url: https://latex-project.org/lppl/
-% hyphenmins:
-%     generation:
-%         left: 1
-%         right: 2
-%     typesetting:
-%         left: 2 # But 1 is also possible
-%         right: 2
-% texlive:
-%     encoding: t2a
-%     babelname: serbianc
-%     legacy_patterns: srhyphc.tex
-%     message: Serbian hyphenation patterns in Cyrillic script
-%     package: serbian
-% ==========================================
-% Osnovni skup paterna dobijen je na osnovu fonoloških osobina
-% srpskohrvatskog jezika.  Pravila i preporuke sam preuzeo iz:
-%
-% M. Pešikan, J. Jerković, M. Pižurica:
-% Pravopis srpskoga jezika
-% Matica srpska, Novi Sad, 1995.
-%
-% U drugom delu se nalaze izuzeci od fonoloških pravila bazirani
-% na boljem psihološkom prelomu reči. Izradjen je korišćenjem
-% sledećih rečnika:
-%
-% Rečnik srpskohrvatskoga književnog jezika
-% Matica srpska, Matica hrvatska, Novi Sad, Zagreb, 1967-1976.
-%
-% Milan Vujaklija: Leksikon stranih reči i izraza
-% Prosveta, Beograd, 1992.
-%
 
 ========================================================================
 hyph-sk.tex
@@ -22068,65 +21613,6 @@ hyph-sq.tex
 %
 
 ========================================================================
-hyph-sv.tex
-========================================================================
-% title: Hyphenation patterns for Swedish
-% copyright: Copyright (C) 1994 Jan Michael Rynning
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Swedish
-%     tag: sv
-% version: 1994-03-03
-% authors:
-%   -
-%     name: Jan Michael Rynning
-%     contact: jmr (at) incolumitas.se
-% licence:
-%     name: LPPL
-%     version: 1.2
-%     or_later: true
-% hyphenmins:
-%     generation:
-%         left: 1
-%         right: 2
-%     typesetting:
-%         left: 2
-%         right: 2
-% changes:
-%     - 1991-01-08: First version available for anonymous FTP.
-%     - 1991-08-08: Changed \aa to \aa0 at end of line, to stop TeX from
-%           concatenating the patterns.
-%     - 1991-09-03: Cleaned up lots of inconsistencies in the dictionary.
-%           As a consequence, the patterns shrunk a lot.  Also added some 4000
-%           one-syllable words, some of which were hyphenated by the old
-%           patterns, and some 1500 compound words, about half of which were
-%           incorrectly hyphenated by the old patterns.
-%     - 1991-11-01: Added another some 6200 compound words, all of which were
-%           incorrectly hyphenated by the old patterns.
-%     - 1991-11-13: Added another some 6500 compound words, all of which were
-%           incorrectly hyphenated by the old patterns.
-%     - 1992-01-30: Changed macros to ^^, for use with LaTeX and dc fonts.
-%     - 1994-03-03: The hyphenated dictionary now contains about 118,000 words.
-%           The hyphenation now works much better for compound words.
-%           Patgen parameters 1 2 20, 2 1 8, 1 4 7, 3 2 1, 1 10000 4.
-% texlive:
-%     encoding: ec
-%     message: Swedish hyphenation patterns
-%     legacy_patterns: svhyph.tex
-%     description: Hyphenation patterns for Swedish in T1/EC and UTF-8 encodings.
-%     babelname: swedish
-% ==========================================
-% These hyphenation patterns work quite well for simple words, but not
-% quite as well for compound words.  I'm working on improving the quality,
-% by adding more words.  If you know any Swedish words which are not
-% correctly hypheneted using these patterns, or if you have questions or
-% comments, please contact me:
-%
-% Jan Michael Rynning <jmr@incolumitas.se>
-%
-
-========================================================================
 hyph-ta.tex
 ========================================================================
 % title: Hyphenation patterns for Tamil
@@ -22295,110 +21781,5 @@ hyph-tk.tex
 %     babelname: turkmen
 %     message: Turkmen hyphenation patterns
 %     description: Hyphenation patterns for Turkmen in T1/EC and UTF-8 encodings.
-%
-
-========================================================================
-hyph-tr.tex
-========================================================================
-% title: Hyphenation patterns for Turkish
-% copyright: Copyright (C) 1987 Pierre A. MacKay, 2008, 2011 TUG
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Turkish
-%     tag: tr
-% authors:
-%     -
-%         name: Pierre A. MacKay
-%     -
-%         name: H. Turgut Uyar
-%         contact: uyar (at) itu.edu.tr
-%     -
-%         name: S. Ekin Kocabas
-%         contact: kocabas (at) stanford.edu
-%     -
-%         name: Mojca Miklavec
-% licence:
-%     name: LPPL
-%     version: 1
-%     or_later: true
-%     url: https://latex-project.org/lppl/lppl-1-0.html
-% hyphenmins:
-%     typesetting:
-%         left: 2
-%         right: 2
-% changes:
-%     - 2008-06-25/27/28 - create this file by adapting Ottoman rules for modern Turkish
-%     - 2011-08-10 - add LPPL licence with permission of Pierre A. MacKay
-% texlive:
-%     encoding: ec
-%     babelname: turkish
-%     legacy_patterns: tkhyph.tex
-%     message: Turkish hyphenation patterns
-%     description: |-
-%         Hyphenation patterns for Turkish in T1/EC and UTF-8 encodings.
-%         Auto-generated from a script included in the distribution.
-%         The patterns for Turkish were first produced for the Ottoman Texts
-%         Project in 1987 and were suitable for both Modern Turkish and Ottoman
-%         Turkish in Latin script, however the required character set didn't fit
-%         into EC encoding, so support for Ottoman Turkish had to be dropped to
-%         keep compatibility with 8-bit engines.
-% ==========================================
-% This file is auto-generated from
-% source/generic/hyph-utf8/languages/tr/generate_patterns_tr.rb
-% that is part of hyph-utf8.
-% Please don't modify this file; modify the generating script instead.
-%
-% Credits:
-% - algorithm developed by P. A. MacKay for the Ottoman Texts Project in 1987
-% - rules adapted for modern Turkish by H. Turgut Uyar <uyar at itu.edu.tr>
-% - initiative to improve Turkish patterns by S. Ekin Kocabas <kocabas at stanford.edu>
-% - script written by Mojca Miklavec <mojca.miklavec.lists at gmail.com> in June 2008
-%
-% See also:
-% - http://mirror.ctan.org/language/turkish/hyphen/turk_hyf.c
-% - http://www.tug.org/TUGboat/Articles/tb09-1/tb20mackay.pdf
-%
-% Differences with Ottoman patterns:
-% - adapted for the use on modern TeX engines, using UTF-8 charactes
-% - only letters for Modern Turkish + âîû (the first one often needed, the other two don't hurt)
-% - (if needed, support for Ottoman Turkish might be provided separately under language code 'ota')
-%
-
-========================================================================
-hyph-uk.tex
-========================================================================
-% title: Hyphenation patterns for Ukrainian
-% copyright: Copyright (C) 1998-2001 Maksym Polyakov
-% notice: This file is part of the hyph-utf8 package.
-%     See http://www.hyphenation.org/tex for more information.
-% language:
-%     name: Ukrainian
-%     tag: uk
-% version: 2001/05/10
-% authors:
-%   -
-%     name: Maksym Polyakov
-%     contact: polyama (at) auburn.edu, mpoliak (at) i.com.ua
-% licence:
-%     name: LPPL
-%     url: https://latex-project.org/lppl/
-% hyphenmins:
-%     typesetting:
-%         left: 2
-%         right: 2
-% texlive:
-%     encoding: t2a
-%     babelname: ukrainian
-%     use_old_patterns_comment: The old system allows choosing patterns and encodings manually. That mechanism needs to be implemented first in this package, so we still fall back on old system.
-%     legacy_patterns: ukrhyph.tex
-%     message: Ukrainian hyphenation patterns
-%     description: |-
-%         Hyphenation patterns for Ukrainian in T2A and UTF-8 encodings.
-%         For 8-bit engines, the 'ukrhyph' package provides a number of
-%         different pattern sets, as well as different (8-bit) encodings, that
-%         can be chosen at format-generation time.  The UTF-8 version only
-%         provides the default pattern set.  A mechanism similar to the one used
-%         for 8-bit patterns may be implemented in the future.
 %
 ```
